@@ -1,9 +1,10 @@
 # Xinyi
 
-Xinyi is a new operating system with its own x86-64 kernel. The first target is UEFI in QEMU.
+Xinyi is a new operating system with its own x86-64 kernel. Its first target is UEFI in QEMU. Xinyi will have its own shell, application model, and desktop, with familiar C interfaces for porting existing software.
 
-The system will have its own shell, application model, and desktop. A C compatibility layer will expose familiar file, process, and pipe interfaces so existing tools can be ported with minimal changes.
+This repository currently contains the project plan and a source snapshot. The new kernel has yet to be written.
 
-The first milestone is a bootable image that can run separate user programs in a pipeline, redirect their output to persistent storage, and read the result after reboot.
-
-The original 32-bit operating system continues as [Xinyi Legacy](https://github.com/jajaengland/xinyi), with its existing releases and hardware support.
+- [AGENTS.md](AGENTS.md) gives a fresh coding session its starting instructions.
+- [ARCHITECTURE.md](ARCHITECTURE.md) records the design direction and open decisions.
+- [ROADMAP.md](ROADMAP.md) defines the first bootable milestone and what follows.
+- [legacy/](legacy/) holds the original 32-bit source for reference. [Xinyi Legacy](https://github.com/jajaengland/xinyi) has the original history and releases.

@@ -1,0 +1,19 @@
+# name|source relative to repository|description[|format (flat/elf)[|extension (bin/elf)]]
+hello|programs/hello/main.rs|Rust greeting
+edit|programs/editor/main.rs|Text editor
+tetris|programs/tetris/main.rs|Falling-block game
+snake|programs/snake/main.rs|Snake with food beeps
+notepad|programs/notepad/main.rs|Graphical text editor (64 KiB documents)|elf|bin
+counter|programs/counter/main.rs|Independent counter window
+terminal|programs/terminal_gui/main.rs|Graphical command terminal with shared clipboard
+files|programs/files/main.rs|Browse folders and open files|elf|bin
+settings|programs/settings/main.rs|Desktop appearance settings
+memdemo|programs/memdemo/main.rs|ELF writable globals and heap demonstration|elf
+viewer|programs/viewer/main.rs|Read-only hex viewer for files up to 1 MiB
+bigdemo|programs/bigdemo/main.rs|Large ELF app with a 128 KiB palette asset|elf
+player|programs/player/main.rs|WAV and sampled audio player|elf
+fonts|programs/fonts/main.rs|Font metrics, wrapping and clipping demo|elf
+trash|programs/trash/main.rs|Restore files from the recycle bin
+image|programs/image/main.rs|Read-only BMP image viewer|elf
+appmgr|programs/appmgr/main.rs|Manage installed application bundles|elf
+hardware|programs/hardware/main.rs|Browse detected devices and driver status
